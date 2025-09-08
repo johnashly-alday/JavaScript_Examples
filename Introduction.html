@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction</title>
+
+</head>
+<body>
+    <!-----Example 1------>
+    <h2>What can JavaScript Do</h2>
+
+    <p id="Demo">JavaScript can change HTML Content.</p>
+
+    <button type="button" onclick='document.getElementById("Demo").innerHTML = "Hello JavaScript!"'>Click Me!</button>
+
+    <!-----Example 2------>
+    <h2>What can JavaScript Can Do?</h2>
+    <p>JavaScript can change HTML attributes values</p>
+    <p>In this case JavaScript changes value of the src (source) attribute of an immage.</p>
+
+    <button  onclick="document.getElementById('myImage').src='pic_bulbon.gif'">Turn on the Light</button>
+    <img id="myImage" src="pic_bulboff.gif" style="width:100px">
+    <button onclick="document.getElementById('myImage').src='pic_bulboff.gif'">Turn Off the Light</button>
+
+    <!-----Example 3------>
+    <h2>What can JavaScript do?</h2>
+    <p id="demo">JavScript can change the style of an HTML Element.</p>
+    <button onclick="document.getElementById('demo').style.fontSize='35px'">Click Me</button>
+
+    <!-----Example 4------>
+    <h2>Whar can JavaScript do?</h2>
+    <p id="dEmo">JavaScript can hide HTML element</p>
+    <button type="button" onclick="document.getElementById('dEmo').style.display='none'">Click Me!</button>
+
+    <!-----Example 5------>
+    <h1>What can JavaScript do?</h1>
+    <p>JavaScript can show hidden HTML element</p>
+    <p id="deMo" style="display:none">Hello JavaScript!</p>
+    <button type="button" onclick="document.getElementById('deMo').style.display='block'">Click Me!</button>
+</body>
+</html>
