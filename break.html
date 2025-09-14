@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Break</title>
+</head>
+<body>
+    <!-----Example 1------>
+    <h1>JavaScript break</h1>
+	<h2>The break Statement in a Loop</h2>
+	<p>Break the loop when the loop counter is 3:</p>
+	<p id="demo"></p>
+
+	<script>
+		let text = "";
+
+		for (let i1 = 0; i1 < 10; i1++) {
+  			if (i1 === 3) { break; }
+  			text += "The number is " + i1 + "<br>";
+		}
+
+		document.getElementById("demo").innerHTML = text;
+	</script>
+
+    <!-----Example 2------>
+    <h1>JavaScript break</h1>
+	<h2>The break Statement in a Loop</h2>
+	<p>Break the loop when the loop counter is 3:</p>
+	<p id="demo1"></p>
+
+	<script>
+		let text1 = "";
+
+		loop1: for (let j = 1; j < 5; j++) {
+  			loop2: for (let i = 1; i < 5; i++) {
+    			if (i === 3) { break loop1; }
+    			text += i + "<br>";
+  			}
+		}
+		document.getElementById("demo1").innerHTML = text1;
+	</script>
+
+    <!-----Example 3------>
+    <h2>JavaScript break</h2>
+	<p id="demo2"></p>
+
+	<script>
+		const cars = ["BMW", "Volvo", "Saab", "Ford"];
+		let text2 = "";
+
+		list: {
+  			text2 += cars[0] + "<br>"; 
+  			text2 += cars[1] + "<br>"; 
+  			break list;
+  			text2 += cars[2] + "<br>"; 
+  			text2 += cars[3] + "<br>"; 
+		}
+
+		document.getElementById("demo2").innerHTML = text2;
+	</script>
+</body>
+</html>

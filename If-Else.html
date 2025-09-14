@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>If Else</title>
+</head>
+<body>
+    <!-----Example 1------>
+    <h1>JavaScript if</h1>
+	<p>Display "Good day!" if the hour is less than 18:00:</p>
+	<p id="demo">Good Evening!</p>
+
+	<script>
+		if (new Date().getHours() < 18) {
+  			document.getElementById("demo").innerHTML = "Good day!";
+		}
+	</script>
+
+    <!-----Example 2------>
+    <h1>JavaScript if .. else</h1>
+	<p>A time-based greeting:</p>
+	<p id="demo1"></p>
+
+	<script>
+		const hour = new Date().getHours(); 
+		let greeting;
+		if (hour < 18) {
+  			greeting = "Good day";
+		} else {
+  			greeting = "Good evening";
+		}
+
+		document.getElementById("demo1").innerHTML = greeting;
+	</script>
+
+    <!-----Example 3------>
+    <h2>JavaScript if .. else</h2>
+	<p>A time-based greeting:</p>
+	<p id="demo2"></p>
+
+	<script>
+		const time = new Date().getHours();
+		let greetings;
+		if (time < 10) {
+  			greetings = "Good morning";
+		} else if (time < 20) {
+ 			 greetings = "Good day";
+		} else {
+  			greetings = "Good evening";
+		}
+		document.getElementById("demo2").innerHTML = greetings;
+	</script>
+
+    <!-----Example 4------>
+    <h2>JavaScript Math.random()</h2>
+	<p id="demo3"></p>
+
+	<script>
+		let text;
+		if (Math.random() < 0.5) {
+  			text = "<a href='https://w3schools.com'>Visit W3Schools</a>";
+		} else {
+  			text = "<a href='https://wwf.org'>Visit WWF</a>";
+		}
+			document.getElementById("demo3").innerHTML = text;
+	</script>
+</body>
+</html>

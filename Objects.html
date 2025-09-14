@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objects</title>
+</head>
+<body>
+    <!-----Example 1------>
+    <h1>Creating JavaScript Objects</h1>
+    <h2>Using an Object Literal</h2>
+    <p id="demo"></p>
+
+    <script>
+        const person = {firstName:"John", lastName:"Doe", age:50, eyeColor:"blue"};
+        document.getElementById("demo").innerHTML = person.firstName + " is " + person.age + " years old.";
+    </script>
+
+    <!-----Example 2----->
+    <h1>JavaScript Objects</h1>
+    <h2>Object Methods</h2>
+    <p>A method is a function definition stored as a property value.</p>
+    <p id="demo1"></p>
+
+    <script>
+        const person1 = {
+        firstName: "John",
+        lastName: "Doe",
+        id: 5566,
+        fullName: function(){
+            return this.firstName + " " + this.lastName;
+        }
+    };
+    document.getElementById("demo1").innerHTML = person.fullName();
+    </script>
+
+    <!-----Example 3----->
+    <h1>JavaScript Objects</h1> 
+    <h2>Object Constructors</h2>
+    <p id="demo2"></p>
+
+    <script>
+        function Person(first, last, age, eye) {
+            this.firstName = first;
+            this.lastName = last;
+            this.age = age;
+            this.eyeColor = eye;
+        }
+        
+        const myFather = new Person("John", "Doe", 50, "blue");
+        const myMother = new Person("Sally", "Rally", 48, "green");
+
+        document.getElementById("demo2").innerHTML = "My father is " + myFather.age + ". My mother is " + myMother.age + "."; 
+    </script>
+
+    
+</body>
+</html>

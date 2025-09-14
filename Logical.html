@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logical</title>
+</head>
+<body>
+    <!-----Example 1------>
+    <h1>JavaScript Logical Operators</h1>
+	<h2>The && (AND) Operator</h2>
+	<p>The && operator returns true if both expressions are true, otherwise false:</p>
+	<p id="demo"></p>
+
+	<script>
+		let x = 6;
+		let y = 3;
+
+		document.getElementById("demo").innerHTML = (x < 10 && y > 1) + "<br>" + (x < 10 && y < 1);
+	</script>
+
+    <!-----Example 2------>
+    <h1>JavaScript Logical Operators</h1>
+	<h2>The || (OR) Operator</h2>
+	<p>The || operator returns true if one or both expressions are true, otherwise false:</p>
+	<p id="demo1"></p>
+
+	<script>
+		let x1 = 6;
+		let y1 = -3;
+		let z = (x1 > 0 || y1 > 0);
+	    document.getElementById("demo1").innerHTML = z;
+	</script>
+
+    <!-----Example 3------>
+    <h1>JavaScript Logical Operators</h1>
+	<h2>The ! (NOT) Operator</h2>
+
+	<p id="demo2"></p>
+	<p id="demo3"></p>
+
+	<script>
+		document.getElementById("demo2").innerHTML = (5 == 8);
+		document.getElementById("demo3").innerHTML = !(5 == 8);
+	</script>
+
+    <!-----Example 4------>
+    <h1>JavaScript Operators</h1>
+	<h2>The ?? Operator</h2>
+	<p>The ?? operator returns the first argument if it is not nullish (null or undefined). Otherwise it returns the second.</p>
+
+	<p id="demo4"></p>
+
+	<script>
+		let name = null;
+		let text = "missing";
+		let result = name ?? text;
+
+		document.getElementById("demo4").innerHTML = "The name is " + result; 
+	</script>
+    <!-----Example 5------>
+    <h1>JavaScript Comparison</h1>
+	<h2>The () ? : (ternary) Operator</h2>
+
+	<p>Input your age and click the button:</p>
+	<input id="age" value="18" />
+	<button onclick="myFunction()">Try it</button>
+
+	<p id="demo5"></p>
+
+	<script>
+		function myFunction() {
+  			let age = document.getElementById("age").value;
+  			let voteable = (age < 18) ? "Too young":"Old enough";
+  			document.getElementById("demo5").innerHTML = voteable + " to vote.";
+		}
+	</script>
+    <!-----Example 6------>
+    <h1>JavaScript Operators</h1>
+	<h2>The ?. (optional chaning) Operator</h2>
+	<p>The ?. operator returns undefined if an object is undefined or null (instead of throwing an error).</p>
+	<p>Car name is:</p>
+	<p id="demo6"></p>
+
+	<script>
+		const car = {type:"Fiat", model:"500", color:"white"};
+		let name1 = car?.name;
+		document.getElementById("demo6").innerHTML = name1;
+	</script>
+</body>
+</html>

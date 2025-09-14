@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment</title>
+</head>
+<body>
+    <!-----Example 1------>
+    <h1>JavaScript Assignments</h1>
+    <h2>Simple Assignment</h2>
+    <h3>The = Operator</h3>
+    <h3>The + Operator</h3>
+    <p>The value of x is:</p>
+    <p id="demo"></p>
+
+    <script>
+        let y = 50
+        let x = 10 + y;
+        document.getElementById("demo").innerHTML = x;
+    </script>
+
+    <!-----Example 2------>
+    <h1>JavaScript Assignments</h1>
+    <h2>Subtraction Assignment</h2>
+    <h3>The -= Operator</h3>
+    <p id="demo1"></p>
+
+    <script>
+        let a = 10;
+        a -= 5;
+        document.getElementById("demo1").innerHTML = "Value of x is: " + a;
+    </script>
+
+    <!-----Example 3------>
+    <h1>JavaScript Assignments</h1>
+    <h2>Multiplication Assignment</h2>
+    <h3>The *= Operator</h3>
+    <p id="demo2"></p>
+
+    <script>
+        let b = 10;
+        b *= 5;
+        document.getElementById("demo2").innerHTML = "Value of x is: " + b;
+    </script>
+
+    <!-----Example 4------>
+    <h1>JavaScript Assignments</h1>
+    <h2>Exponentiation Assignment</h2>
+    <h3>The **= Operator</h3>
+    <p id="demo3"></p>
+
+    <script>
+        let c = 10;
+        c **= 5;
+        document.getElementById("demo3").innerHTML = "Value of x is: " + c;
+    </script>
+
+    <!-----Example 5------>
+    <h1>JavaScript Assignments</h1>
+    <h2>Division Assignment</h2>
+    <h3>The /= Operator</h3>
+    <p id="demo4"></p>
+
+    <script>
+        let d = 10;
+        d /= 5;
+        document.getElementById("demo4").innerHTML = d;
+    </script>
+
+    <!-----Example 6------>
+    <h1>JavaScript Assignments</h1>
+    <h2>Remainder Assignment</h2>
+    <h3>The %= Operator</h3>
+    <p id="demo5"></p>
+
+    <script>
+        let e = 10;
+        e %= 5;
+        document.getElementById("demo5").innerHTML = "Value of x is: " + e;
+    </script>
+
+    <!-----Example 7------>
+    <h1>JavaScript Assignments</h1>
+    <h2>Logical AND Assignment</h2>
+    <h3>The &&= Operator</h3>
+    <p>If the first value is true, the second value is assigned.</p>
+    <p id="demo6"></p>
+
+    <script>
+        let x1 = true;
+        let y1 = x1 &&= 10;
+        document.getElementById("demo6").innerHTML = "Value of y is: " + y1;
+    </script>
+
+    <!-----Example 8------>
+    <h1>JavaScript Assignments</h1>
+    <h2>Logical OR Assignment</h2>
+    <h3>The ||= Operator</h3>
+    <p>If the first value is false, the second value is assigned:</p>
+    <p id="demo7"></p>
+
+    <script>
+        let x2 = false;
+        let y2 = x ||= 10;
+        document.getElementById("demo7").innerHTML = "Value of y is: " + y2;
+    </script>
+
+    <!-----Example 9------>
+    <h1>JavaScript Assignments</h1>
+    <h2>The Nullish Operator</h2>
+    <h3>The ??= Operator</h3>
+    <p>If the first value is undefined or null, the second value is assigned.</p>
+    <p id="demo8"></p>
+
+    <script>
+        let x3;
+        x3 ??= 10;
+        document.getElementById("demo8").innerHTML = "x is: " + x3; 
+    </script>
+
+    <!-----Example 10------>
+    <h1>JavaScript Assignments</h1>
+    <h2>The Spread Operator</h2>
+    <h3>The ... Operator</h3>
+    <p id="demo9"></p>
+
+    <script>
+        let text = "12345";
+        let min = Math.min(...text);
+        let max = Math.max(...text);
+        document.getElementById("demo9").innerHTML = "Minimum is: " + min + "<br>Maximum is: " + max;
+    </script>
+
+</body>
+</html>

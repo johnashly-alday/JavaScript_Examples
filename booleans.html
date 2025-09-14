@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booleans</title>
+</head>
+<body>
+    <!-----Example 1------>
+    <h1>JavaScript Boolean</h1>
+	<h2>Use Case: Equality</h2>
+	<p id="demo"></p>
+
+	<script>
+		let x = 5;
+		document.getElementById("demo").innerHTML = (x == 8) + "<br>" + (x != 8) + "<br>" + (x > 8) + "<br>" + (x < 8);
+	</script>
+
+    <!-----Example 2------>
+    <h1>JavaScript Boolean</h1>
+	<h2>Use Case: if .. else</h2>
+	<p id="demo1"></p>
+
+	<script>
+		const hour = new Date().getHours(); 
+		let greeting;
+
+		if (hour < 18) {
+  			greeting = "Good day!";
+		} else {
+  			greeting = "Good evening!";
+		}	
+		document.getElementById("demo1").innerHTML = greeting;
+	</script>
+
+    <!-----Example 3------>
+    <h1>JavaScript Boolean</h1>
+	<h2>Use Case: While Loop</h2>
+	<p id="demo2"></p>
+
+	<script>
+		let text = "";
+		let i = 1;
+
+		while (i < 10) {
+  			text += i;
+  			i++;
+		}
+		document.getElementById("demo2").innerHTML = text;
+	</script>
+
+    <!-----Example 4------>
+    <h1>JavaScript Booleans</h1>
+	<p>Display the value of Boolean(10 > 9):</p>
+	<p id="demo3"></p>
+
+	<script>
+		document.getElementById("demo3").innerHTML = Boolean(10 > 9);
+	</script>
+
+    <!-----Example 5------>
+    <h1>JavaScript Booleans</h1>
+	<p id="demo4"></p>
+
+	<script>
+		document.getElementById("demo4").innerHTML =
+		"100 is " + Boolean(100) + "<br>" +
+		"3.14 is " + Boolean(3.14) + "<br>" +
+		"-15 is " + Boolean(-15) + "<br>" +
+		'"Hello" is ' + Boolean("Hello") + "<br>" +
+		"'false' is " + Boolean('false') + "<br>" +
+		"(1 + 7 + 3.14) is " + Boolean(1 + 7 + 3.14);
+	</script>
+
+    <!-----Example 6------>
+    <h1>JavaScript Booleans</h1>
+	<p>Booleans and Boolean objects cannot be safely compared:</p>
+	<p id="demo5"></p>
+
+	<script>
+		let x1 = false;
+		let y = new Boolean(false);
+		document.getElementById("demo5").innerHTML = typeof x1 + "<br>" + typeof y;
+	</script>
+</body>
+</html

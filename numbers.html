@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numbers</title>
+</head>
+<body>
+    <!-----Example 1------>
+    <h2>JavaScript Numbers</h2>
+    <p>Extra large or extra small numbers can be written with scientific (exponent) notation:</p>
+    <p id="demo"></p>
+
+    <script>
+        let x = 123e5;
+        let y = 123e-5;
+        document.getElementById("demo").innerHTML = x + "<br>" + y;
+    </script>
+
+    <!-----Example 2------>
+    <h1>JavaScript Numbers</h1>
+    <h2>Integer Precision</h2>
+    <p>Integers (numbers without a period or exponent notation) are accurate up to 15 digits:</p>
+    <p id="demo1"></p>
+
+    <script>
+        let x1 = 999999999999999;
+        let y1 = 9999999999999999;
+        document.getElementById("demo1").innerHTML = x1 + "<br>" + y1;
+    </script>
+
+    <!-----Example 3------>
+    <h2>JavaScript Numbers</h2>
+    <p>Floating point arithmetic is not always 100% accurate:</p>
+    <p id="demo3"></p>
+
+    <p>But it helps to multiply and divide:</p>
+    <p id="demo4"></p>
+
+    <script>
+        let x2 = 0.2 + 0.1;
+        document.getElementById("demo3").innerHTML = "0.2 + 0.1 = " + x2;
+        let y2 = (0.2*10 + 0.1*10) / 10;
+        document.getElementById("demo4").innerHTML = "0.2 + 0.1 = " + y2;
+    </script>
+
+    <!-----Example 4------>
+    <h2>JavaScript Numbers</h2>
+    <p>JavaScript will try to convert strings to numbers when dividing:</p>
+    <p id="demo5"></p>
+
+    <script>
+        let x3 = "100";
+        let y3 = "10";
+        let z3 = x3 / y3;   
+        document.getElementById("demo5").innerHTML = z3;
+    </script>
+
+    <!-----Example 5------>
+    <h2>JavaScript Numbers</h2>
+    <p>A number divided by a non-numeric string becomes NaN (Not a Number):</p>
+    <p id="demo6"></p>
+
+    <script>
+        document.getElementById("demo6").innerHTML = 100 / "Apple";
+    </script>
+
+    <!-----Example 6------>
+    <h2>JavaScript Numbers</h2>
+    <p>You can use the global JavaScript function isNaN() to find out if a value is not a number:</p>
+    <p id="demo7"></p>
+
+    <script>
+        let x4 = 100 / "Apple";
+        document.getElementById("demo7").innerHTML = isNaN(x4);
+    </script>
+    <!-----Example 7------>
+    <h2>JavaScript Numbers</h2>
+    <p>Infinity is returned if you calculate a number outside the largest possible number:</p>
+    <p id="demo8"></p>
+
+    <script>
+        let myNumber = 2; 
+        let txt = "";
+        while (myNumber != Infinity) {
+            myNumber = myNumber * myNumber;
+            txt = txt + myNumber + "<br>";
+        }
+        document.getElementById("demo8").innerHTML = txt;
+    </script>
+
+    <!-----Example 8------>
+    <h2>JavaScript Numbers</h2>
+    <p>The toString() method can output numbers from base 2 to 36:</p>
+    <p id="demo9"></p>
+
+    <script>
+        let myNumber1 = 32;
+        document.getElementById("demo9").innerHTML = "Decimal 32 = " + "<br><br>" + 
+        "Hexatrigesimal (base 36): " + myNumber1.toString(36) + "<br>" +
+        "Duotrigesimal (base 32): " + myNumber1.toString(32) + "<br>" +
+        "Hexadecimal (base 16): " + myNumber1.toString(16) + "<br>" +
+        "Duodecimal (base 12): " + myNumber1.toString(12) + "<br>" +
+        "Decimal (base 10): " + myNumber1.toString(10) + "<br>" +
+        "Octal (base 8): " + myNumber1.toString(8) + "<br>" +
+        "Binary (base 2): " + myNumber1.toString(2);
+    </script>
+
+</body>
+</html>

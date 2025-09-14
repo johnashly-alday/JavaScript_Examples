@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Const</title>
+</head>
+<body>
+    <!-----Example 1------>
+    <h2>JavaScript const</h2>
+    <p>Declaring a constant array does NOT make the elements unchangeable:</p>
+    <p id="demo"></p>
+
+    <script>
+        const cars = ["Saab", "Volvo", "BMW"];
+        cars[0] = "Toyota";
+        cars.push("Audi");
+        document.getElementById("demo").innerHTML = cars; 
+    </script>
+
+    <!-----Example 1------>
+    <h2>JavaScript Const</h2>
+    <p>Declaring a constant object does NOT make the objects properties unchangeable:</p>
+    <p id="Demo"></p>
+
+    <script>
+        const car = {type: "fiat" ,model: "500", color: "white"};
+        car.color = "red";
+        car.owner = "Johnson";
+        document.getElementById("Demo").innerHTML = "Car owner is " + car.owner; 
+    </script>
+</body>
+</html>

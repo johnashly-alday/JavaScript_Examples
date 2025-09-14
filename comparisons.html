@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparisons</title>
+</head>
+<body>
+    <!-----Example 1------>
+    	<h1>JavaScript Comparison</h1>
+	    <h2>The <= (greater than) or Equal</h2>
+	    <p id="demo1"></p>
+        <h1>JavaScript Comparison</h1>
+        <p id="demo2"></p>
+        <h1>JavaScript Comparison</h1>
+        <p id="demo3"></p>
+        <h1>JavaScript Comparison</h1>
+        <p id="demo4"></p>
+        <h1>JavaScript Comparison</h1>
+        <p id="demo5"></p>
+        <h1>JavaScript Comparison</h1>
+        <p id="demo6"></p>
+        <h1>JavaScript Comparison</h1>
+        <p id="demo7"></p>
+        <h1>JavaScript Comparison</h1>
+        <p id="demo8"></p>
+
+	<script>
+		document.getElementById("demo1").innerHTML = 2 < 12;
+        document.getElementById("demo2").innerHTML = 2 < "12";
+        document.getElementById("demo3").innerHTML = 2 < "John";
+        document.getElementById("demo4").innerHTML = 2 > "John";
+        document.getElementById("demo5").innerHTML = 2 == "John";
+        document.getElementById("demo6").innerHTML = "2" < "12";
+        document.getElementById("demo7").innerHTML = "2" > "12";
+        document.getElementById("demo8").innerHTML = "2" == "12";
+	</script>
+
+    <!-----Example 2------>
+    <h2>JavaScript Comparisons</h2>
+	<p>Input your age and click the button:</p>
+	<input id="age" value="18" />
+	<button onclick="myFunction()">Try it</button>
+	<p id="demo9"></p>
+
+	<script>
+		function myFunction() {
+  			let voteable;
+  			let age = Number(document.getElementById("age").value);
+  			if (isNaN(age)) {
+    			voteable = "Input is not a number";
+  			} else {
+    			voteable = (age < 18) ? "Too young" : "Old enough";
+  			}
+  			document.getElementById("demo9").innerHTML = voteable + " to vote";
+			}
+	</script>
+</body>
+</html>

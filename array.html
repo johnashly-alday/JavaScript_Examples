@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+</head>
+<body>
+    <!-----Example 1------>
+    <h1>JavaScript Arrays</h1>
+    <p id="demo"></p>
+
+    <script>
+        const cars = ["Saab", "Volvo", "BMW"];
+        document.getElementById("demo").innerHTML = cars;
+    </script>
+
+    <!-----Example 2------>
+    <h1>JavaScript Arrays</h1>
+    <p id="demo1"></p>
+
+    <script>
+        const cars1 = [];
+        cars1[0]= "Saab";
+        cars1[1]= "Volvo";
+        cars1[2]= "BMW";
+        document.getElementById("demo1").innerHTML = cars;
+    </script>
+
+    <!-----Example 3------>
+    <h1>JavaScript Arrays</h1>
+    <h2>Bracket Indexing</h2>
+    <p>JavaScript array elements are accessed using numeric indexes (starting from 0).</p>
+    <p id="demo2"></p>
+
+    <script>
+        const cars2 = ["Saab", "Volvo", "BMW"];
+        cars2[0] = "Opel";
+        document.getElementById("demo2").innerHTML = cars;
+    </script>
+
+    <!-----Example 4------>
+    <h1>JavaScript Arrays</h1> 
+    <h2>The toString() Method</h2>
+    <p>The toString() method returns the elements of an array as a comma separated string:</p>
+    <p id="demo3"></p>
+
+    <script>
+        const fruits = ["Banana", "Orange", "Apple", "Mango"];
+        let myList = fruits.toString();
+        document.getElementById("demo3").innerHTML = myList;
+    </script>
+    <!-----Example 5------>
+    <h1>JavaScript Arrays</h1>
+    <h2>The length Property</h2>
+    <p>The length property returns the length of an array:</p>
+
+    <p id="demo4"></p>
+
+    <script>
+        const fruits1 = ["Banana", "Orange", "Apple", "Mango"];
+        let size = fruits1.length;
+        document.getElementById("demo4").innerHTML = size;
+    </script>
+
+    <!-----Example 6------>
+    <h1>JavaScript Arrays</h1>
+    <h2>Looping an Array</h2>
+
+    <p id="demo5"></p>
+
+    <script>
+        const fruits2 = ["Banana", "Orange", "Apple", "Mango"];
+        let fLen = fruits2.length;
+        let text = "<ul>";
+        for (let i = 0; i < fLen; i++) {
+            text += "<li>" + fruits2[i] + "</li>";
+        }
+        text += "</ul>";
+
+        document.getElementById("demo5").innerHTML = text;
+    </script>
+
+    <!-----Example 7------>
+    <h1>JavaScript Arrays</h1>
+    <h2>The forEach() Method</h2>
+    <p>Call a function for each array element:</p>
+    <p id="demo6"></p>
+
+    <script>
+        const fruits3 = ["Banana", "Orange", "Apple", "Mango"];
+        let text1 = "<ul>";
+        fruits3.forEach(myFunction);
+        text1 += "</ul>";
+        document.getElementById("demo6").innerHTML = text1;
+
+        function myFunction(value) {
+            text1 += "<li>" + value + "</li>";
+        } 
+    </script>
+
+    <!-----Example 7------>
+    <h1>JavaScript Arrays</h1>
+    <h2>The push() Method</h2>
+    <p>The push method appends a new element to an array.</p>
+    <button onclick="myFunction()">Try it</button>
+
+    <p id="demo6"></p>
+
+    <script>
+        const fruits4 = ["Banana", "Orange", "Apple"];
+        document.getElementById("demo").innerHTML = fruits;
+
+        function myFunction() {
+            fruits4.push("Lemon");
+            document.getElementById("demo6").innerHTML = fruits4;
+        }
+    </script>
+</body>
+</html>
